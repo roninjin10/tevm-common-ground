@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "name": "Community Murals",
+  "pot": 725,
+  "rule": "quadratic",
+  "projects": ["Morning Mural", "Night Mural"],
+  "actions": [
+    {"type":"give","who":2,"pairs":[[0,9],[1,16]]},
+    {"type":"give","who":3,"pairs":[[0,9],[1,16]]}
+  ]
+}
